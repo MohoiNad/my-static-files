@@ -1,0 +1,25 @@
+{
+  "name": "БиоЦепь - Премиальная студия телесных практик",
+  "short_name": "БиоЦепь",
+  "description": "Кинезиология, остеопатия, мануальная терапия и массаж в Москве. Диагностика и лечение причин боли. Запись онлайн.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2c5f8d",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "lang": "ru-RU",
+  "dir": "ltr",
+  "categories": ["health", "medical", "wellness"]
+}

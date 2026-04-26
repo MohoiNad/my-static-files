@@ -1,0 +1,35 @@
+# БиоЦепь - Премиальная студия телесных практик
+# https://biochaincentr.com
+
+User-agent: *
+Allow: /
+
+# Основные разделы
+Allow: /about
+Allow: /methods
+Allow: /price-list
+Allow: /reviews
+Allow: /blog
+Allow: /faq
+Allow: /loyalty
+Allow: /partners
+
+# Sitemap
+Sitemap: https://biochaincentr.com/sitemap.xml
+
+# Специфичные настройки для Яндекса
+User-agent: Yandex
+Allow: /
+
+# Специфичные настройки для Google
+User-agent: Googlebot
+Allow: /
+
+# Ограничения скорости сканирования
+Crawl-delay: 1
+
+# Блокировка служебных файлов
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /*.json
+Disallow: /*.config.*
